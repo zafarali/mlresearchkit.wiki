@@ -1,4 +1,7 @@
-# 
+# Storage
+
+## Checking how much data you have stored
+A quicker alternative to `du -sh ./` might be to use `diskusage_report`
 
 # Scheduling
 ## Checking your (group) priority
