@@ -20,8 +20,11 @@ A quicker alternative to `du -sh ./` might be to use `diskusage_report`
 ## Checking your (group) priority
 Replace cpu/gpu with the allocation you want to check and `prof1` with the name of your prof
 
-
 ```sshare -A def-prof1_{cpu,gpu} -al``` 
+
+## Cluster status
+
+See how busy the cluster is (how many running, queued vs idle jobs) by using `partition-stats`
 
 # Software
 ## Wheelhouse on ComputeCanada
