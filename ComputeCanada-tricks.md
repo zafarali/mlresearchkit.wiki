@@ -1,3 +1,5 @@
+Related topics: [Reinforcement Learning on ComputeCanada](https://github.com/zafarali/mlresearchkit/wiki/Reinforcement-Learning-on-ComputeCanada#roboschool).
+
 # Running experiments with multiple seeds
 
 If you need to run the same experiments with `n` different seeds, you could technically make a bash script and request `n` cpus and use a combination of `&` and `wait` to run the experiments. However, a more efficient way that takes advantage of `backfilling` is to use jobarrays:
