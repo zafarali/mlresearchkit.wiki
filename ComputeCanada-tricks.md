@@ -13,6 +13,21 @@ python run_mnist.py -e $EPOCHS -a $ARCHITECTURE -nl $NON_LINEARITY --seed $SLURM
 
 `$SLURM_ARRAY_TASK_ID` just returns one of the numbers `0, 1, 2`.
 
+## Waiting for arrays to complete before plotting
+
+Often analysis/plotting will happen once the job has completed. With job arrays this can be more complicated if you are not familiar with `dependencies`:
+
+```
+sbatch my_job_array_task.sh # record the Job ID
+sbatch --dependency=afterany:JOB_ID_HERE plotting_script.sh
+```
+
+This will wait until ALL the jobs from the array complete before running `plotting_script.sh`. More useful goodies here: https://hpc.nih.gov/docs/job_dependencies.html
+
+ 
+
+
+
 # Storage
 
 ## Checking how much data you have stored
